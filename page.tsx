@@ -46,7 +46,7 @@ export default function Page() {
         button{background:#2f3f8f;color:#fff;border:0;cursor:pointer}
         article{background:#fff;padding:12px;border-left:4px solid #2f3f8f;margin-bottom:10px;white-space:pre-wrap;overflow-wrap:anywhere}
       `}</style>
-      <h1>Team desk</h1>
+      <h1>Team desk </h1>
       <p role="status">{note}</p>
       {!data ? (
         <>
